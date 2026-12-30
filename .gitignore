@@ -1,0 +1,12 @@
+# Pinegrow generated files
+_pgbackup/
+_pginfo/
+pinegrow.json
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Editor temporary files
+*.tmp
+*.bak
