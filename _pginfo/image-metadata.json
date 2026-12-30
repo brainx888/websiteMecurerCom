@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "assets": {
+    "image-mxp5pvnm-wugdfbf160d": {
+      "id": "image-mxp5pvnm-wugdfbf160d",
+      "source": "project:EnglishSite/IeegSuite/BasicImg/Reimagining%20Healthcare%20with%20AI.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    },
+    "image-mxp5qax7-fpkjntbg6zo": {
+      "id": "image-mxp5qax7-fpkjntbg6zo",
+      "source": "project:EnglishSite/IeegSuite/..BasicImg/Reimagining%20Healthcare%20with%20AI.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    },
+    "image-mxp5qb87-pep7a66ffz": {
+      "id": "image-mxp5qb87-pep7a66ffz",
+      "source": "project:EnglishSite/BasicImg/Reimagining%20Healthcare%20with%20AI.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    },
+    "image-mxp5qcvs-5dw30iez07": {
+      "id": "image-mxp5qcvs-5dw30iez07",
+      "source": "project:EnglishSite/..BasicImg/Reimagining%20Healthcare%20with%20AI.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    },
+    "image-mxp5qd5l-wdp6tsf471": {
+      "id": "image-mxp5qd5l-wdp6tsf471",
+      "source": "project:BasicImg/Reimagining%20Healthcare%20with%20AI.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": "sha256:da768c13aba6f831d8db5be9dd0e179620a793380af2b6059f18b8c3b36ac2b8",
+      "available": true
+    },
+    "image-my3n27jm-h6pidal0d7k": {
+      "id": "image-my3n27jm-h6pidal0d7k",
+      "source": "project:1stHighLightgif/highlighsample02.gif",
+      "remembered": {},
+      "suggestions": {},
+      "revision": "sha256:942fd1988ae8d095d9470ddecaf0ca947ee5ecf3acdf6dbcb49a6c665f1b9810",
+      "available": true
+    }
+  },
+  "sources": {
+    "project:EnglishSite/IeegSuite/BasicImg/Reimagining%20Healthcare%20with%20AI.png": {
+      "asset": "image-mxp5pvnm-wugdfbf160d",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:EnglishSite/IeegSuite/..BasicImg/Reimagining%20Healthcare%20with%20AI.png": {
+      "asset": "image-mxp5qax7-fpkjntbg6zo",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:EnglishSite/BasicImg/Reimagining%20Healthcare%20with%20AI.png": {
+      "asset": "image-mxp5qb87-pep7a66ffz",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:EnglishSite/..BasicImg/Reimagining%20Healthcare%20with%20AI.png": {
+      "asset": "image-mxp5qcvs-5dw30iez07",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:BasicImg/Reimagining%20Healthcare%20with%20AI.png": {
+      "asset": "image-mxp5qd5l-wdp6tsf471",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:1stHighLightgif/highlighsample02.gif": {
+      "asset": "image-my3n27jm-h6pidal0d7k",
+      "kind": "original",
+      "cropToken": null
+    }
+  }
+}

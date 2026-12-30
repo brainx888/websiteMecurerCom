@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>AcqManager | Real-Time Signal Processing &amp; 6DOF Digitization</title>
+        <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #131c31;
+      --border: #233252;
+      --text: #e6edf7;
+      --muted: #9fb0cc;
+      --accent: #38bdf8;
+      --accent-2: #2dd4bf;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: rgba(11, 18, 32, 0.92);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container, .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 68px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 24px;
+      font-weight: 500;
+    }
+    nav a.active, nav a:hover { color: var(--text); }
+    .hero { padding: 64px 0 36px; }
+    .eyebrow {
+      color: var(--accent-2);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 16px; }
+    .lead { color: var(--muted); font-size: 1.125rem; max-width: 840px; }
+    .figure-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 32px 0;
+    }
+    .figure-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
+    .figure-caption {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 12px;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+      margin: 36px 0 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .card h2 {
+      color: var(--accent);
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+    }
+    .card ul {
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    .card li { margin-bottom: 10px; }
+    .card strong { color: var(--text); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+    </head>
+    <body>
+        <header>
+            <div class="nav-container">
+                <a href="index.html" class="brand">AcqManager</a>
+                <nav>
+                    <a href="index.html">Overview</a>
+                    <a href="AcqManagertechnology.html" class="active">Signal Processing &amp; 6DOF</a>
+                    <a href="workflows.html">Clinical &amp; Research Workflows</a>
+                </nav>
+            </div>
+        </header>
+        <main class="container">
+            <section class="hero">
+                <div class="eyebrow">Embedded DSP &amp; Spatial Co-Registration</div>
+                <h1>Real-Time Digital Filtering, Dynamic Montages, and Markerless 6DOF Digitization</h1>
+                <p class="lead">
+        From raw sensor streams to MRI-aligned source coordinates, AcqManager processes neural signals in real time—delivering conditioned waveforms, live montages, and co-registered 3D sensor geometry during acquisition. </p>
+            </section>
+            <figure class="figure-card">
+                <img src="images/fig2-dsp-6dof.png" alt="Real-time digital signal processing pipeline and 6DOF markerless 3D sensor digitization aligned to MRI"/>
+                <figcaption class="figure-caption">
+                    <strong>Figure 2. Real-Time DSP Pipeline and 6DOF Spatial Alignment.</strong> Multi-channel neural time series pass through configurable digital filters and montage operators into 2D topographic contour maps (left), while markerless 6DOF sensor and fiducial digitization aligns functional sensors with structural MRI coordinates (right).
+                </figcaption>
+            </figure>
+            <section class="two-col">
+                <div class="card">
+                    <h2>Embedded Real-Time Signal Processing</h2>
+                    <ul>
+                        <li>
+                            <strong>Digital Filter Families:</strong> Supports real-time Biquad, FIR (Hamming, von Hann, and Kaiser windows), and IIR (Butterworth, Chebyshev, and Elliptic) filters with configurable passband/stopband frequencies, filter orders, ripple, and stopband attenuation.
+                        </li>
+                        <li>
+                            <strong>Baseline &amp; Trend Conditioning:</strong> Removes DC offsets and slow baseline drifts online with embedded linear-trend removal.
+                        </li>
+                        <li>
+                            <strong>Dynamic Montages &amp; Virtual Channels:</strong> Performs real-time Channel-cross-Channel (CxC) re-referencing, custom virtual channel calculations, and virtual sensor computations for source-level monitoring.
+                        </li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2>Markerless 6DOF 3D Sensor Digitization</h2>
+                    <ul>
+                        <li>
+                            <strong>5-Foot Radius Tracking:</strong> Integrates a factory-calibrated 6-degrees-of-freedom (6DOF

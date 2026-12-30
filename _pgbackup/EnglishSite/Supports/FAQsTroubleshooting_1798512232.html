@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" data-pgc-master="../../master.html">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title data-pgc-field="page_title">Mecurer LLC - FAQs &amp; Troubleshooting</title>
+        <link rel="stylesheet" href="../../css/site.css">
+        <style>
+            .faq-hub {
+                max-width: 960px;
+                margin: 0 auto;
+                padding: 1.25rem 0 2rem;
+            }
+            .faq-hub-lead {
+                margin: 0.5rem 0 1.25rem;
+                line-height: 1.6;
+            }
+            .faq-index-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 0.85rem;
+                margin: 1rem 0 2rem;
+            }
+            .faq-index-card {
+                border: 1px solid #cbd5e1;
+                border-radius: 6px;
+                padding: 0.9rem 1rem;
+                background: #f8fafc;
+            }
+            .faq-index-card h2 {
+                margin: 0 0 0.35rem;
+                font-size: 1.05rem;
+                color: #1e3a5f;
+            }
+            .faq-index-card p {
+                margin: 0 0 0.5rem;
+                font-size: 0.9rem;
+                color: #334155;
+            }
+            .faq-index-card a {
+                font-weight: 600;
+                text-decoration: none;
+            }
+            .faq-section {
+                border-top: 2px solid #1e3a5f;
+                padding-top: 1rem;
+                margin-top: 2rem;
+            }
+            .faq-section h2 {
+                margin: 0 0 0.4rem;
+                color: #1e3a5f;
+            }
+            .faq-note {
+                background: #f1f5f9;
+                border-left: 4px solid #1e3a5f;
+                padding: 0.65rem 0.9rem;
+                margin: 0.6rem 0 1rem;
+                font-size: 0.94rem;
+            }
+            .faq-qa {
+                margin: 0.9rem 0 1.15rem;
+                line-height: 1.55;
+            }
+            .faq-qa dt {
+                font-weight: 700;
+                color: #0f172a;
+                margin-bottom: 0.25rem;
+            }
+            .faq-qa dd {
+                margin: 0 0 0.5rem 1.25rem;
+            }
+            .faq-qa ul,
+            .faq-qa ol {
+                margin: 0.35rem 0 0.5rem 1.25rem;
+            }
+            .faq-back {
+                font-size: 0.9rem;
+                margin-top: 0.5rem;
+            }
+        </style>
+    </head>
+    <body class="lang-en">
+        <header class="site-header">
+            <a href="../../index.html" class="hero-banner-link"> <img src="../../BasicImg/Reimagining Healthcare with AI.png" alt="Reimagining Research and Care with AI" class="hero-banner"> </a>
+        </header>
+        <div class="site-body">
+            <nav class="site-menu" aria-label="Main menu">
+                <ul>
+                    <li>
+                        <a href="../../index.html" class="menu-top">Home</a>
+                    </li>
+                    <li>
+                        <span class="menu-top" tabindex="0">Products</span>
+                        <ul>
+                            <li>
+                                <a href="../BrainX/aboutBrainX.html">BrainX-Task</a>
+                            </li>
+                            <li>
+                                <a href="../AcqManager/acqManagerAbout.html">AcqManager</a>
+                            </li>
+                            <li>
+                                <a href="../MEGProcessor/AboutMEGProcessor.html">MEG Processor</a>
+                            </li>
+                            <li>
+                                <a href="../EEGStudio/AboutEEGStudio.html">EEG Studio</a>
+                            </li>
+                            <li>
+                                <a href="../MSL/AboutMSL.html" title="Magnetic Source Locator">MSL / MESOL</a>
+                            </li>
+                            <li>
+                                <a href="../CADMI3D/AboutCadmi3D.html" title="Computer Assisted Diagnostic Imaging">CADMI 3D</a>
+                            </li>
+                            <li>
+                                <a href="../CADMI2D/AboutCadmi2D.html">CADMI 2D</a>
+                            </li>
+                            <li class="menu-sep" role="separator"></li>
+                            <li>
+                                <a href="../BrainXDevices/AboutBrainXDevices.html" title="Stimulation system or task presentation/delivery system">BrainX Hardware</a>
+                            </li>
+                            <li>
+                                <a href="../PortableMEG/PortableMEG.html">Portable MEG</a>
+                            </li>
+                            <li>
+                                <a href="../rTeleVEEG/rTeleVEEG.html">rTeleVEEG</a>
+                            </li>
+                            <li>
+                                <a href="../IGTS/IGTS.html">IGTS</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <span class="menu-top" tabindex="0">Solutions</span>
+                        <ul>
+                            <li>
+                                <a href="../BrainXParadigm/BrainXParadigm.html" title="Design stimulation paradigms and tasks">Paradigms and Tasks</a>
+                            </li>
+                            <li class="menu-sep" role="separator"></li>
+                            <li>
+                                <a href="../PACS/PACSx.html" title="Picture Archiving and Communication System">PACS</a>
+                            </li>
+                            <li>
+                                <a href="../Telemedicine/Telemedicine.html" title="Telemedicine or remote medicine">Telemedicine</a>
+                            </li>
+                            <li>
+                                <a href="../Telehealth/Telehealth.html" title="Hospital Information Management System (HIS)">Telehealth</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <span class="menu-top" tabindex="0">Downloads</span>
+                        <ul>
+                            <li>
+                                <a href="../../LoginDownload/ContactDownload.html">Software</a>
+                            </li>
+                            <li>
+                                <a href="../../LoginDownload/ContactDownload.html">Documents</a>
+                            </li>
+                            <li>
+                                <a href="../../LoginDownload/ContactDownload.html">Tutorials</a>
+                            </li>
+                            <li>
+                                <a href="../../LoginDownload/ContactDownload.html">Training Material</a>
+                            </li>
+                            <li>
+                                <a href="../../LoginDownload/ContactDownload.html" title="Other material including PPT, publications (open access)">Other</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <span class="menu-top" tabindex="0">Support</span>
+                        <ul>
+                            <li>
+                                <a href="FAQsTroubleshooting.html">FAQs &amp; Troubleshooting (All Products)</a>
+                            </li>
+                            <li>
+                                <a href="FAQBrainX.html">FAQ about BrainX-Task</a>
+                            </li>
+                            <li>
+                                <a href="FAQMEGProcessor.html">FAQ about MEG Processor</a>
+                            </li>
+                            <li>
+                                <a href="FAQEEGStudio.html">FAQ about EEG Studio</a>
+                            </li>
+                            <li>
+                                <a href="Contacts.html">Send Email</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <span class="menu-top" tabindex="0">Careers</span>
+                        <ul>
+                            <li>
+                                <a href="../Jobs/EmploymentInfo.html">Employment Information</a>
+                            </li>
+                            <li>
+                                <a href="../Jobs/ResearchSalesManager.html">Research Sales Manager</a>
+                            </li>
+                            <li>
+                                <a href="../Jobs/ClinicalSalesManager.html">Clinical Sales Manager</a>
+                            </li>
+                            <li>
+                                <a href="../Jobs/SalesManager.html">Marketing and Sales Manager</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <span class="menu-top" tabindex="0">News</span>
+                        <ul>
+                            <li>
+                                <a href="../News/News2026.html">2026</a>
+                            </li>
+                            <li>
+                                <a href="../News/News2016.html">2016</a>
+                            </li>
+                            <li>
+                                <a href="../News/News2015.html">2015</a>
+                            </li>
+                            <li>
+                                <a href="../News/News2014.html">2014</a>
+                            </li>
+                            <li>
+                                <a href="../News/NewsArchive.html">Archive</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <span class="menu-top" tabindex="0">Contact</span>
+                        <ul>
+                            <li>
+                                <a href="Contacts.html">Contact Us</a>
+                            </li>
+                            <li>
+                                <a href="mailto:support@mecurer.com">support@mecurer.com</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <span class="menu-top" tabindex="0">About</span>
+                        <ul>
+                            <li>
+                                <a href="../About/OurValueMission.html">Our Value and Mission</a>
+                            </li>
+                            <li>
+                                <a href="../About/AboutCompany.html">Our Company</a>
+                            </li>
+                            <li>
+                                <a href="../About/AboutTeam.html">Our Team and Members</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <span class="menu-top" tabindex="0">🌐</span>
+                        <ul>
+                            <li>
+                                <a href="../../index.html"><img src="../../BasicImg/LanguageEnglishIcon.jpg" alt=""> English</a>
+                            </li>
+                            <li>
+                                <a href="../../ChineseSite/index.html"><img src="../../BasicImg/LanguageChineseIcon.jpg" alt=""> 中文</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <main data-pgc-field="main_content">
+                <div class="content faq-hub" id="content1">
+                    <h1 id="top">Frequently Asked Questions &amp; Troubleshooting</h1>
+                    <p class="faq-hub-lead">Central FAQ directory for Mecurer LLC software products. Jump directly to any product section below, or review the legacy BrainX-Task Q&amp;A preserved from the previous page.</p>
+                    <nav aria-label="Product FAQ directory">
+                        <div class="faq-index-grid">
+                            <div class="faq-index-card">
+                                <h2>BrainX-Task</h2>
+                                <p>Stimulus presentation, timing, triggers, and troubleshooting.</p>
+                                <a href="#faq-brainx-task">Jump to BrainX-Task FAQ</a> &middot; <a href="FAQBrainX.html">Dedicated page</a>
+                            </div>
+                            <div class="faq-index-card">
+                                <h2>AcqManager</h2>
+                                <p>Multi-channel MEG, EEG, and iEEG acquisition &amp; sync.</p>
+                                <a href="#faq-acqmanager">Jump to AcqManager FAQ</a>
+                            </div>
+                            <div class="faq-index-card">
+                                <h2>MEG Processor</h2>
+                                <p>MEG preprocessing, HFOs, source imaging, and runtime FAQ.</p>
+                                <a href="#faq-meg-processor">Jump to MEG Processor FAQ</a> &middot; <a href="FAQMEGProcessor.html">Dedicated page</a>
+                            </div>
+                            <div class="faq-index-card">
+                                <h2>EEG Studio</h2>
+                                <p>Scalp EEG review, spike/seizure workflows, and FAQ.</p>
+                                <a href="#faq-eeg-studio">Jump to EEG Studio FAQ</a> &middot; <a href="FAQEEGStudio.html">Dedicated page</a>
+                            </div>
+                            <div class="faq-index-card">
+                                <h2>IEEG Studio</h2>
+                                <p>Intracranial SEEG/ECoG analysis, onset zones, and mapping.</p>
+                                <a href="#faq-ieeg-studio">Jump to IEEG Studio FAQ</a>
+                            </div>
+                            <div class="faq-index-card">
+                                <h2>MESOL</h2>
+                                <p>Magnetoelectrical source localization &amp; network modeling.</p>
+                                <a href="#faq-mesol">Jump to MESOL FAQ</a>
+                            </div>
+                            <div class="faq-index-card">
+                                <h2>CADMI</h2>
+                                <p>Multimodal AI clinical decision-support &amp; reporting.</p>
+                                <a href="#faq-cadmi">Jump to CADMI FAQ</a>
+                            </div>
+                        </div>
+                    </nav>
+                    <section class="faq-section" id="faq-brainx-task">
+                        <h2>BrainX-Task FAQ</h2>
+                        <div class="faq-note">Dedicated page: <a href="FAQBrainX.html">FAQBrainX.html</a> &middot; Product overview: <a href="../BrainX/aboutBrainX.html">aboutBrainX.html</a>
+                        </div>
+                        <dl class="faq-qa">
+                            <dt>1. What unique features does BrainX-Task provide?</dt>
+                            <dd>Millisecond-level timing, direct video/audio/trigger synchronization, paradigm merge, event logging, multi-monitor support, UNICODE text, serial/parallel/USB I/O, and reusable task modules.</dd>
+                            <dt>2. Can I keep an older BrainX installation side-by-side with a newer version?</dt>
+                            <dd>Yes, side-by-side installations are supported. Back up legacy experiment files before converting them to newer formats (such as <code>.es2</code>), because converted files may not reopen in older builds.
+                            </dd>
+                            <dt>3. Are legacy BrainX paradigms compatible with newer versions?</dt>
+                            <dd>Most paradigms upgrade cleanly, though format conversion can be one-way; keep backup copies of original files.</dd>
+                            <dt>4. How do I run a task or visual/auditory paradigm?</dt>
+                            <dd>
+                                <ol>
+                                    <li>Open or drag-and-drop the paradigm file (or insert image/audio assets via the menu/toolbar).</li>
+                                    <li>Click <strong>Run</strong> to open the task window.
+                                    </li>
+                                    <li>Press <strong>Return</strong> to start and <strong>Escape</strong> to stop.
+                                    </li>
+                                </ol>
+                            </dd>
+                            <dt>5. How do I record response times and triggers?</dt>
+                            <dd>Enable log-file recording (microsecond timestamps in text/CSV-compatible logs) or configure motor/input trigger routes so button responses use distinct trigger codes from stimulus markers.</dd>
+                            <dt>6. What causes missing DLL errors (such as <code>mfc100u.dll</code> or DirectX runtime errors)?</dt>
+                            <dd>Install the matching Microsoft Visual C++ Redistributable and DirectX runtime components for your Windows architecture (x64 vs. x86). Legacy notes in the prior file also referenced <code>BrainX@live.com</code>; use <a href="Contacts.html">Contacts.html</a> or <a href="mailto:support@mecurer.com">support@mecurer.com</a> for current support.
+                            </dd>
+                        </dl>
+                        <p class="faq-back"><a href="#top">Back to top</a></p>
+                    </section>
+                    <section class="faq-section" id="faq-acqmanager">
+                        <h2>AcqManager FAQ</h2>
+                        <div class="faq-note">Product overview: <a href="../AcqManager/acqManagerAbout.html">acqManagerAbout.html</a>
+                        </div>
+                        <dl class="faq-qa">
+                            <dt>What systems and transports does AcqManager support?</dt>
+                            <dd>Designed for synchronized real-time acquisition across wearable OPM-MEG, scalp EEG, and invasive EEG (sEEG/ECoG), with Serial/COM, Bluetooth, and Wi-Fi streaming plus hardware-free simulator modes for testing.</dd>
+                            <dt>How do I troubleshoot dropped packets or clock drift?</dt>
+                            <dd>Verify buffer sizing, port/interface contention, and shared trigger/clock alignment; test with the built-in simulator first to isolate hardware vs. pipeline issues.</dd>
+                        </dl>
+                        <p class="faq-back"><a href="#top">Back to top</a></p>
+                    </section>
+                    <section class="faq-section" id="faq-meg-processor">
+                        <h2>MEG Processor FAQ</h2>
+                        <div class="faq-note">Dedicated page: <a href="FAQMEGProcessor.html">FAQMEGProcessor.html</a> &middot; Product overview: <a href="../MEGProcessor/AboutMEGProcessor.html">AboutMEGProcessor.html</a>
+                        </div>
+                        <dl class="faq-qa">
+                            <dt>What workflows are covered by MEG Processor?</dt>
+                            <dd>Preprocessing, artifact/noise handling, epileptiform spike and HFO analysis, source imaging, and functional connectivity workflows.</dd>
+                            <dt>Where can I find full MEG Processor Q&amp;A?</dt>
+                            <dd>See <a href="FAQMEGProcessor.html">FAQ about MEG Processor</a> or contact <a href="mailto:support@mecurer.com">support@mecurer.com</a> with acquisition system details.
+                            </dd>
+                        </dl>
+                        <p class="faq-back"><a href="#top">Back to top</a></p>
+                    </section>
+                    <section class="faq-section" id="faq-eeg-studio">
+                        <h2>EEG Studio FAQ</h2>
+                        <div class="faq-note">Dedicated page: <a href="FAQEEGStudio.html">FAQEEGStudio.html</a> &middot; Product overview: <a href="../EEGStudio/AboutEEGStudio.html">AboutEEGStudio.html</a>
+                        </div>
+                        <dl class="faq-qa">
+                            <dt>What is EEG Studio used for?</dt>
+                            <dd>Scalp EEG review, spectral/evoked analysis, interictal discharge and seizure workflows, and integration with multimodal clinical suites.</dd>
+                            <dt>Where can I find full EEG Studio Q&amp;A?</dt>
+                            <dd>See <a href="FAQEEGStudio.html">FAQ about EEG Studio</a> or reach out via <a href="Contacts.html">Contacts.html</a>.
+                            </dd>
+                        </dl>
+                        <p class="faq-back"><a href="#top">Back to top</a></p>
+                    </section>
+                    <section class="faq-section" id="faq-ieeg-studio">
+                        <h2>IEEG Studio FAQ</h2>
+                        <div class="faq-note">Note: Dedicated <code>FAQIEEGStudio.html</code> page is not yet linked in the master navigation; contact <a href="mailto:support@mecurer.com">support@mecurer.com</a> for full documentation.
+                        </div>
+                        <dl class="faq-qa">
+                            <dt>How does IEEG Studio differ from scalp EEG Studio?</dt>
+                            <dd>Focuses on intracranial recordings (sEEG and ECoG), seizure onset zone inspection, propagation mapping, and contact-level review alongside imaging.</dd>
+                            <dt>How should invasive findings be validated?</dt>
+                            <dd>Cross-check electrode coordinates against coregistered structural/CT imaging and multidisciplinary clinical review before surgical decisions.</dd>
+                        </dl>
+                        <p class="faq-back"><a href="#top">Back to top</a></p>
+                    </section>
+                    <section class="faq-section" id="faq-mesol">
+                        <h2>MESOL FAQ</h2>
+                        <div class="faq-note">Product overview: <a href="../MSL/AboutMSL.html">AboutMSL.html</a> (MSL / Magnetic Source Locator)
+                        </div>
+                        <dl class="faq-qa">
+                            <dt>What does MESOL handle?</dt>
+                            <dd>Electromagnetic source localization and network estimation integrating MEG, EEG, and/or iEEG signals with subject anatomy.</dd>
+                            <dt>How should source estimates be interpreted?</dt>
+                            <dd>Treat inverse solutions and frequency-encoded maps alongside forward-model assumptions, SNR, and multimodal concordance rather than as standalone proof.</dd>
+                        </dl>
+                        <p class="faq-back"><a href="#top">Back to top</a></p>
+                    </section>
+                    <section class="faq-section" id="faq-cadmi">
+                        <h2>CADMI FAQ</h2>
+                        <div class="faq-note">Product overviews: <a href="../CADMI3D/AboutCadmi3D.html">AboutCadmi3D.html</a> &middot; <a href="../CADMI2D/AboutCadmi2D.html">AboutCadmi2D.html</a>
+                        </div>
+                        <dl class="faq-qa">
+                            <dt>What role does CADMI play?</dt>
+                            <dd>Computer-assisted multimodal interpretation and decision support combining imaging, lab, and clinical context to reduce review burden.</dd>
+                            <dt>Does CADMI replace clinician sign-off?</dt>
+                            <dd>No. Outputs are decision-support aids intended for specialist review and verification within institutional governance.</dd>
+                        </dl>
+                        <p class="faq-back"><a href="#top">Back to top</a></p>
+                    </section>
+                </div>
+            </main>
+            <footer class="site-footer">
+                <hr>
+                <p><em>Mecurer LLC provides three years of free e-mail support after you purchase a license from our sales office or through our distributors.
+                For users of our free software, support is available only to those who pay a service fee, hold a support contract, or make a donation. Please feel free to contact us if you have any questions:</em> <a href="mailto:support@mecurer.com"><em>support@mecurer.com</em></a><br> <em>Thank you for your support.</em></p>
+            </footer>
+        </div>
+    </body>
+</html>
